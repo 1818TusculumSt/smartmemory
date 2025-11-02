@@ -75,13 +75,14 @@ class MemoryEngine:
             # API provider dimensions for common models
             api_dims = {
                 # Voyage AI models
-                "voyage-3": 1024,
+                "voyage-3-large": 1024,
                 "voyage-3.5": 1024,
-                "voyage-3-lite": 512,
+                "voyage-3.5-lite": 1024,
                 "voyage-code-3": 1024,
+                "voyage-code-2": 1536,
                 "voyage-finance-2": 1024,
-                "voyage-multilingual-2": 1024,
                 "voyage-law-2": 1024,
+                "voyage-multilingual-2": 1024,
                 # OpenAI models
                 "text-embedding-3-small": 1536,
                 "text-embedding-3-large": 3072,

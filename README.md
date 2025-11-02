@@ -279,6 +279,40 @@ See [ARCHITECTURE.md](ARCHITECTURE.md) for full technical documentation.
 - **Logs:** `%APPDATA%\Claude\logs\mcp.log` for debugging
 - **Documentation:** [ARCHITECTURE.md](ARCHITECTURE.md) for technical details
 
+## Roadmap
+
+SmartMemory v2.0 is currently in **Phase 1** of a comprehensive enhancement plan. The complete roadmap is detailed in [smartmemory-v2-omnibus-spec.md](smartmemory-v2-omnibus-spec.md).
+
+**Phase 1: Foundation** ✅ (Completed)
+- Enhanced metadata (categories, importance, sentiment)
+- Tag-based organization
+- Time-based retrieval
+- Quality curation tools (pin, archive, importance)
+
+**Phase 2: Advanced Search** (Planned)
+- Multi-dimensional filtering (semantic + temporal + categorical)
+- Hybrid time-relevance scoring
+- Entity-based search
+
+**Phase 3: Quality & Curation** (Planned)
+- Duplicate detection and cleanup
+- Bulk operations
+- Export/backup functionality
+
+**Phase 4: Analytics & Insights** (Planned)
+- Memory timeline visualization
+- Pattern detection
+- Usage analytics
+- Gap identification
+
+**Phase 5: Smart Features** (Planned)
+- AI-powered memory summaries
+- Automatic relationship detection
+- Insight generation
+- Multi-modal memories (images, audio)
+
+See the [v2.0 Omnibus Specification](smartmemory-v2-omnibus-spec.md) for complete technical details, API designs, and implementation timelines.
+
 ## Contributing
 
 Contributions welcome! We especially need help with:
@@ -288,6 +322,10 @@ Contributions welcome! We especially need help with:
 - Local LLM integration (Ollama, llama.cpp, vLLM)
 - Offline-first architecture with no cloud dependencies
 - Memory export/import for portability
+
+**🚀 Phase 2+ Features from Roadmap**
+- See [smartmemory-v2-omnibus-spec.md](smartmemory-v2-omnibus-spec.md) for detailed feature specs
+- Advanced search, analytics, and AI-powered insights
 
 **How to contribute:**
 
